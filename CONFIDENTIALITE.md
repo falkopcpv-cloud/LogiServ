@@ -34,7 +34,7 @@ L'AutoMod est celui de Discord : les messages y sont analysés par Discord.
 | Alertes | Chaînes suivies. Pour Twitch, aussi l'identifiant Discord du membre |
 | Tickets ouverts | Identifiant de la personne, salon et date. Effacé à la fermeture |
 | Avis | Identifiant, note et date. Le texte est publié sur Discord, pas gardé dans la base |
-| Codes d'accès | Empreinte du code, qui l'a créé, qui l'a utilisé et quand |
+| Codes et clés VIP / Partenaire | Empreinte du code, qui l'a créé, qui l'a utilisé et quand, date de fin. Si la personne quitte le Discord officiel, la clé est marquée perdue. Effacé quand le fondateur supprime la ligne |
 | Statistiques | Des nombres par jour, sans liste de personnes |
 | Accès donné au créateur | Date et actions effectuées, visibles par le propriétaire |
 
