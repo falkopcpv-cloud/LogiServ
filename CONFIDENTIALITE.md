@@ -36,6 +36,7 @@ L'AutoMod est celui de Discord : les messages y sont analysés par Discord.
 | Avis | Identifiant, note et date. Le texte est publié sur Discord, pas gardé dans la base |
 | Codes et clés VIP / Partenaire | Empreinte du code, qui l'a créé, qui l'a utilisé et quand, date de fin. Si la personne quitte le Discord officiel, la clé est marquée perdue. Effacé quand le fondateur supprime la ligne |
 | Statistiques | Des nombres par jour, sans liste de personnes |
+| Présence sur le Discord officiel | La date où LogiServ a vu que tu n'y étais pas, pour compter les jours de délai |
 | Accès donné au créateur | Date et actions effectuées, visibles par le propriétaire |
 
 Des journaux techniques peuvent contenir des identifiants Discord, par exemple quand le salon piège sanctionne quelqu'un.
