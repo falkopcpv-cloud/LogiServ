@@ -1,6 +1,6 @@
 # 🔒 Confidentialité
 
-*Mise à jour : 2 décembre 2026. Cette page concerne l'application LogiServ et le bot Discord LogiServ.*
+*Mise à jour : 3 décembre 2026. Cette page concerne l'application LogiServ et le bot Discord LogiServ.*
 
 ## En bref
 
@@ -36,7 +36,8 @@ L'AutoMod est celui de Discord : les messages y sont analysés par Discord.
 | Avis | Identifiant, note et date. Le texte est publié sur Discord, pas gardé dans la base |
 | Codes et clés VIP / Partenaire | Empreinte du code, qui l'a créé, qui l'a utilisé et quand, date de fin. Si la personne quitte le Discord officiel, la clé est marquée perdue. Effacé quand le fondateur supprime la ligne |
 | Statistiques | Des nombres par jour, sans liste de personnes |
-| Bot streaming (Twitch) | Ta chaîne Twitch (identifiant et pseudo), l'autorisation donnée à LogiServ pour nommer le bot modérateur, tes réglages, et les 200 dernières sanctions (pseudo, règle, sanction, date). Le texte des messages du chat n'est pas enregistré. Tout est effacé quand tu déconnectes ta chaîne |
+| Bot streaming (Twitch) | Ta chaîne Twitch (identifiant et pseudo), l'autorisation donnée à LogiServ pour nommer le bot modérateur et voir qui est abonné à ta chaîne, tes réglages, et les 200 dernières sanctions (pseudo, règle, sanction, date). Le texte des messages du chat n'est pas enregistré. Tout est effacé quand tu déconnectes ta chaîne |
+| Rôle des abonnés Twitch | Quand un membre clique sur « Lier mon compte Twitch » : son identifiant Discord, son identifiant et son pseudo Twitch, et la date. LogiServ ne reçoit aucun autre droit sur son compte Twitch. Effacé si le bot quitte le serveur |
 | Présence sur le Discord officiel | La date où LogiServ a vu que tu n'y étais pas, pour compter les jours de délai |
 | Accès donné au créateur | Date et actions effectuées, visibles par le propriétaire |
 
